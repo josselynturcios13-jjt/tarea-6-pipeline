@@ -1,0 +1,29 @@
+{
+  "name": "tarea-6-pipeline",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest",
+    "lint": "eslint .",
+    "build": "echo build exitoso"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/josselynturcios13-jjt/tarea-6-pipeline.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/josselynturcios13-jjt/tarea-6-pipeline/issues"
+  },
+  "homepage": "https://github.com/josselynturcios13-jjt/tarea-6-pipeline#readme",
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^9.39.4",
+    "globals": "^17.4.0",
+    "jest": "^30.3.0"
+  }
+}
